@@ -26,6 +26,16 @@ python3 -m venv .venv
 
 Then open http://127.0.0.1:8000/docs for the interactive API documentation.
 
+## Streamlit UI
+
+A web UI for the API is included in `streamlit_app.py`. With the API running:
+
+```bash
+.venv/bin/streamlit run streamlit_app.py
+```
+
+Open http://localhost:8501 — it provides tabs to list, add, update, and delete employees. Set `API_URL` to point at a non-local API (default: `http://localhost:8000`).
+
 ## Test
 
 ```bash
